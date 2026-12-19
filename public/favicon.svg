@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="s360-ring" x1="6" y1="34" x2="34" y2="6" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D94E28" />
+      <stop offset="100%" stop-color="#F27144" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="#141A24" />
+  <path
+    d="M31.25 17.61A11.5 11.5 0 1 1 22.39 8.75"
+    stroke="url(#s360-ring)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M14.2 20.4l4.4 4.4 9.8-12.4"
+    stroke="#FFFFFF"
+    stroke-width="3.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
